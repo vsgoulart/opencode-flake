@@ -26,24 +26,24 @@
   "v2": {
     "cli": {
       "aarch64-darwin": {
-        "hash": "sha256-mSMHvTvoMFE+e0glhl4rc7JvJGIxrsX+E/IfCSl3ROg=",
-        "url": "https://opencode.ai/files/bin/2.5.0/opencode-darwin-arm64.zip"
+        "hash": "sha256-8kuxfHF2qQZIJ7UJjZU1g67U34mwFDKumav+PmBo5co=",
+        "url": "https://opencode.ai/files/bin/2.5.1/opencode-darwin-arm64.zip"
       },
-      "version": "2.5.0",
+      "version": "2.5.1",
       "x86_64-linux": {
-        "hash": "sha256-L5jM366yMLAs78IIjPVQvTW8TiURjR5N702pU6zT4Sg=",
-        "url": "https://opencode.ai/files/bin/2.5.0/opencode-linux-x64.tar.gz"
+        "hash": "sha256-RPufs95hHJjqQqH1tfwBaVIET2mvr9OSuG+Ge2QpHe8=",
+        "url": "https://opencode.ai/files/bin/2.5.1/opencode-linux-x64.tar.gz"
       }
     },
     "desktop": {
       "aarch64-darwin": {
-        "hash": "sha256-5uPh7vH+rlwn5ANQvMWzTOqNTyvyXSXXnnlCia6Ow3E=",
-        "url": "https://opencode.ai/files/bin/2.5.0/opencode-desktop-mac-arm64.app.tar.gz"
+        "hash": "sha256-T6aMRdGk1tbc223qGDChiZsk7jC80lHCtJpqSQvmmmc=",
+        "url": "https://opencode.ai/files/bin/2.5.1/opencode-desktop-mac-arm64.app.tar.gz"
       },
-      "version": "2.5.0",
+      "version": "2.5.1",
       "x86_64-linux": {
-        "hash": "sha256-/CvFndBSL9pAl0r3EoKRVT+XrkTu6aHVwAbxTyNu7sI=",
-        "url": "https://opencode.ai/files/bin/2.5.0/opencode-desktop-linux-amd64.deb"
+        "hash": "sha256-nAt7uNolxiin3sQXedJCsPwzCmV3I44p04LrY2Mk0/I=",
+        "url": "https://opencode.ai/files/bin/2.5.1/opencode-desktop-linux-amd64.deb"
       }
     }
   }
